@@ -1,0 +1,2 @@
+import { expect, test } from "@playwright/test";
+test("workspace opens with core navigation and demo actions", async ({ page }) => { const errors: string[] = []; page.on("console", message => { if (message.type() === "error") errors.push(message.text()) ;}); await page.goto("/"); await expect(page.getByRole("heading", { name: "告警分诊工作台" })).toBeVisible(); await expect(page.getByRole("button", { name: /模拟新告警/ })).toBeVisible(); await expect(page.getByRole("button", { name: /原始告警流/ })).toBeVisible(); expect(errors).toEqual([]) ;});

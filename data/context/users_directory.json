@@ -1,0 +1,10 @@
+[
+  {"user_id":"alice.chen","email":"alice.chen@corp.com","name":"陈爱丽","department":"财务部","title":"高级财务专员","usual_location":"中国-上海","privilege_level":"standard","has_script_ops_duty":false},
+  {"user_id":"svc_backup","email":"wang.ops@corp.com","name":"数据库备份服务账号（责任人：王强）","department":"基础架构运维部","title":"自动化服务账号","usual_location":"内网机房","privilege_level":"high_service_account","has_script_ops_duty":true},
+  {"user_id":"li.dev","email":"li.dev@corp.com","name":"李明","department":"云平台研发部","title":"资深服务端工程师","usual_location":"中国-上海","privilege_level":"developer","has_script_ops_duty":true},
+  {"user_id":"zhao.mkt","email":"zhao.mkt@corp.com","name":"赵敏","department":"市场增长部","title":"大客户运营经理","usual_location":"中国-北京","privilege_level":"standard","has_script_ops_duty":false},
+  {"user_id":"wang.ops","email":"wang.ops@corp.com","name":"王强","department":"基础架构运维部","title":"运维负责人","usual_location":"中国-上海","privilege_level":"privileged","has_script_ops_duty":true},
+  {"user_id":"sun.hr","email":"sun.hr@corp.com","name":"孙敏","department":"人力资源部","title":"人力资源专员","usual_location":"中国-上海","privilege_level":"standard","has_script_ops_duty":false},
+  {"user_id":"chen.sec","email":"chen.sec@corp.com","name":"陈威","department":"安全运营中心","title":"安全分析师","usual_location":"中国-上海","privilege_level":"security_analyst","has_script_ops_duty":false},
+  {"user_id":"build.bot","email":"devops@corp.com","name":"CI/CD 构建服务账号","department":"云平台研发部","title":"自动化服务账号","usual_location":"内网机房","privilege_level":"service_account","has_script_ops_duty":true}
+]

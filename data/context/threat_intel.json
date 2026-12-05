@@ -1,0 +1,7 @@
+[
+  {"ip":"185.220.101.42","verdict":"malicious","risk_score":96,"category":"C2 Server / CobaltStrike Beacon","geo":"荷兰-阿姆斯特丹","source":"VirusTotal & AlienVault OTX","notes":"近 7 天活跃于针对亚太区财务人员的钓鱼木马回连基础设施"},
+  {"ip":"45.142.212.99","verdict":"malicious","risk_score":94,"category":"Data Exfiltration / Bulletproof Hosting","geo":"俄罗斯-莫斯科","source":"ThreatBook & AbuseIPDB","notes":"高危防弹主机，频繁关联勒索软件数据窃取外传活动"},
+  {"ip":"91.240.118.172","verdict":"suspicious_scanner","risk_score":82,"category":"Automated SSH Brute-Force Scanner","geo":"德国-法兰克福","source":"GreyNoise & Shodan","notes":"全网自动化无差别扫描节点，主要进行弱口令撞库探测"},
+  {"ip":"103.21.244.10","verdict":"benign_corporate","risk_score":0,"category":"Enterprise Authorized VPN Egress","geo":"新加坡","source":"企业 IT 网络资产白名单","notes":"公司研发专网新加坡出口网关，需强制 MFA 登录"},
+  {"ip":"10.20.8.15","verdict":"benign_internal","risk_score":0,"category":"Internal Backup Server","geo":"内网-生产隔离区","source":"CMDB","notes":"DB-BACKUP-01 内网合法冷备目标地址"}
+]

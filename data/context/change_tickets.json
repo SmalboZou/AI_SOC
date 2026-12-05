@@ -1,0 +1,5 @@
+[
+  {"ticket_id":"CHG-2026-1198","title":"云平台研发部新加坡海外节点压测与 VPN 连通性验证","applicant":"li.dev@corp.com","window_start":"2026-12-04T09:00:00+08:00","window_end":"2026-12-04T19:00:00+08:00","status":"approved","related_assets":["LAPTOP-ENG-07"]},
+  {"ticket_id":"CHG-2026-1205","title":"生产区运维跳板机扩容上线 JUMP-SERVER-02","applicant":"wang.ops@corp.com","window_start":"2026-12-07T10:00:00+08:00","window_end":"2026-12-07T18:00:00+08:00","status":"approved","related_assets":["JUMP-SERVER-01","JUMP-SERVER-02"]},
+  {"ticket_id":"CHG-2026-1210","title":"财务结算系统 Q4 月度关账维护","applicant":"alice.chen@corp.com","window_start":"2026-12-06T01:00:00+08:00","window_end":"2026-12-06T04:00:00+08:00","status":"approved","related_assets":["LAPTOP-042","FIN-DB-01"]}
+]

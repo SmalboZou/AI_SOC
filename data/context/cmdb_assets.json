@@ -1,0 +1,12 @@
+[
+  {"host_id":"LAPTOP-042","internal_ip":"10.0.5.42","os":"Windows 11 Enterprise","owner_email":"alice.chen@corp.com","department":"财务部","criticality":"high","role":"财务结算办公终端（可访问财务审批系统）"},
+  {"host_id":"JUMP-SERVER-01","internal_ip":"10.10.2.10","os":"Windows Server 2022","owner_email":"wang.ops@corp.com","department":"基础架构运维部","criticality":"critical","role":"生产区运维跳板机（主节点）"},
+  {"host_id":"JUMP-SERVER-02","internal_ip":"10.10.2.11","os":"Windows Server 2022","owner_email":"wang.ops@corp.com","department":"基础架构运维部","criticality":"critical","role":"生产区运维跳板机（2026-12 新扩容备节点）"},
+  {"host_id":"DB-BACKUP-01","internal_ip":"10.20.8.15","os":"Ubuntu 24.04 LTS","owner_email":"wang.ops@corp.com","department":"基础架构运维部","criticality":"critical","role":"内网核心数据库冷备归档服务器"},
+  {"host_id":"EDGE-SSH-GW","internal_ip":"172.16.0.10","public_ip":"203.0.113.20","os":"Debian 12","owner_email":"wang.ops@corp.com","department":"基础架构运维部","criticality":"medium","role":"DMZ 边界堡垒机入口（已开启 Fail2Ban 自动封禁）"},
+  {"host_id":"LAPTOP-ENG-07","internal_ip":"10.0.8.77","os":"macOS 15","owner_email":"li.dev@corp.com","department":"云平台研发部","criticality":"medium","role":"后端研发工程师办公本"},
+  {"host_id":"LAPTOP-MKT-18","internal_ip":"10.0.12.18","os":"Windows 11 Pro","owner_email":"zhao.mkt@corp.com","department":"市场增长部","criticality":"medium","role":"客户运营经理办公本（拥有 CRM 只读与导出权限）"},
+  {"host_id":"FIN-DB-01","internal_ip":"10.20.1.10","os":"Ubuntu 22.04 LTS","owner_email":"alice.chen@corp.com","department":"财务部","criticality":"critical","role":"财务核心结算数据库"},
+  {"host_id":"LAPTOP-HR-11","internal_ip":"10.0.14.11","os":"Windows 11 Enterprise","owner_email":"sun.hr@corp.com","department":"人力资源部","criticality":"medium","role":"人力资源办公终端"},
+  {"host_id":"BUILD-RUNNER-03","internal_ip":"10.0.20.33","os":"Ubuntu 24.04 LTS","owner_email":"li.dev@corp.com","department":"云平台研发部","criticality":"high","role":"CI/CD 自动化构建节点"}
+]
