@@ -1,0 +1,20 @@
+.queuePanel{min-height:0;height:100%}
+.queueHeader{align-items:flex-start;padding-bottom:10px}
+.queueHeader p{font-size:10px}
+.reduction{max-width:220px;text-align:right;line-height:1.5;white-space:normal}
+.queueTools{padding:10px 13px 11px;gap:12px;align-items:stretch}
+.searchGroup,.filterField{min-width:0;display:flex;flex-direction:column;gap:5px;color:#798691;font-size:8px}
+.searchGroup{flex:1}
+.searchGroup>span,.filterField>span{color:#84919b;font-size:9px;font-weight:600;letter-spacing:.1px}
+.searchGroup :global(.search-field){width:100%;min-width:0;height:34px;border-radius:6px}
+.filterField{width:190px;flex:none}
+.filterField select{width:100%;height:34px;padding:0 28px 0 10px;border:1px solid #303b46;border-radius:6px;background:#151c23;color:#d2dbe0;font-size:9px;outline:none}
+.filterField select:focus-visible{outline:2px solid #6e9cff;outline-offset:2px}
+.filterField select:hover{border-color:#465562}
+.queueContent{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:4px 11px 12px;scrollbar-gutter:stable}
+.queueContent .case-card{margin:4px 0 8px}
+.queueFooter{flex:none;padding-top:8px;padding-bottom:8px}
+.emptyQueue{margin:10px 4px;padding:22px 14px;border:1px dashed #34404a;border-radius:6px;text-align:center;color:#84919b;font-size:10px}
+@media(max-width:1200px){.reduction{max-width:155px;font-size:8px}.filterField{width:170px}}
+@media(max-width:700px){.queueHeader{flex-direction:column;gap:4px}.reduction{max-width:none;text-align:left}.queueTools{flex-direction:column;gap:10px}.searchGroup,.filterField{width:100%}.queueContent{max-height:42vh}}
+:global(html[data-theme="light"]) .filterField,:global(html[data-theme="light"]) .searchGroup{color:#65747d}:global(html[data-theme="light"]) .searchGroup>span,:global(html[data-theme="light"]) .filterField>span{color:#65747d}:global(html[data-theme="light"]) .filterField select{background:#fff;border-color:#d4dde2;color:#263640}:global(html[data-theme="light"]) .emptyQueue{border-color:#d0dade;color:#687781}
